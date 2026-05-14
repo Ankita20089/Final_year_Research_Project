@@ -1,0 +1,5 @@
+ipykernel
+earthengine-api
+pandas
+numpy
+
